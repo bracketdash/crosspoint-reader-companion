@@ -673,7 +673,7 @@ void BaseTheme::drawRecentBookCover(GfxRenderer& renderer, Rect rect, const std:
         }
       }
 
-      // Boxes and their text both centre on `rect`, not the screen: the home
+      // Boxes and their text both center on `rect`, not the screen: the home
       // screen narrows this rect when something else needs the space beside the
       // cover, and the two have to move together.
       const int boxWidth = maxTextWidth + boxPadding * 2;
@@ -745,7 +745,7 @@ HomeCompanionLayout BaseTheme::getHomeCompanionLayout(const GfxRenderer& rendere
   }
 
   // Rows here are full-width boxes, so there is nothing to sit beside. The
-  // cover tile is the other big block: it centres its book inside whatever rect
+  // cover tile is the other big block: it centers its book inside whatever rect
   // it is handed, so narrowing that rect slides the book left and opens a column
   // on the right. The cover's own 90%-of-width cap scales with the rect, so it
   // shrinks to suit rather than colliding with the companion.

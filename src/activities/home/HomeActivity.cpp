@@ -248,7 +248,7 @@ void HomeActivity::onEnter() {
   // menu cursor moves but is fresh every time you come back. Drawn at random
   // rather than in rotation, and never the same one twice running -- a repeat
   // reads as a bug even when it is chance. Not persisted: an SD write is not
-  // worth it for flavour text, and a reshuffle after a reboot is harmless.
+  // worth it for flavor text, and a reshuffle after a reboot is harmless.
   static uint32_t lastQuote = UINT32_MAX;
   const uint8_t quoteCount = companion::quoteCountFor(CompanionTracker::activeId(), COMPANION.currentMood());
   if (quoteCount > 1) {
@@ -429,7 +429,7 @@ void HomeActivity::drawCompanion(const Rect region) const {
   const int spriteW = companion::poseWidth(scale);
   const int spriteH = companion::poseHeight(scale);
 
-  // Character and labels are centred as one block, so the status sits directly
+  // Character and labels are centered as one block, so the status sits directly
   // under the feet instead of drifting to the bottom of the strip.
   const int blockH = spriteH + BOB_HEIGHT + labelBlock;
   const int blockTop = stripTop + std::max(0, (available - blockH) / 2);
@@ -452,26 +452,26 @@ void HomeActivity::drawCompanion(const Rect region) const {
   companion::drawPose(renderer, id, mood, restless ? spriteX : leftEdge + SIDE_MARGIN, drawY, scale,
                       restless && walkingBack);
 
-  // Status lines sit centred under the character's whole pacing range, not
+  // Status lines sit centered under the character's whole pacing range, not
   // under the sprite itself, so they stay put while the character moves.
   const int lane = WALK_TRAVEL + spriteW;
   {
     const int labelW = renderer.getTextWidth(UI_10_FONT_ID, label, EpdFontFamily::BOLD);
     const int subW = sub[0] != '\0' ? renderer.getTextWidth(SMALL_FONT_ID, sub) : 0;
 
-    // Both lines share one centre so they read as a block. That centre starts
+    // Both lines share one center so they read as a block. That center starts
     // under the character but is pushed right far enough that the widest line
     // still clears the screen edge -- "27 min to Thriving" is wider than the
-    // character it sits under, so centring on the sprite alone runs it off.
+    // character it sits under, so centering on the sprite alone runs it off.
     const int widest = std::max(labelW, subW);
-    int centreX = leftEdge + SIDE_MARGIN + lane / 2;
-    centreX = std::max(centreX, leftEdge + SIDE_MARGIN + widest / 2);
-    centreX = std::min(centreX, pageWidth - SIDE_MARGIN - widest / 2);
+    int centerX = leftEdge + SIDE_MARGIN + lane / 2;
+    centerX = std::max(centerX, leftEdge + SIDE_MARGIN + widest / 2);
+    centerX = std::min(centerX, pageWidth - SIDE_MARGIN - widest / 2);
 
     const int labelY = blockTop + artHeight + LABEL_GAP;
-    renderer.drawText(UI_10_FONT_ID, centreX - labelW / 2, labelY, label, true, EpdFontFamily::BOLD);
+    renderer.drawText(UI_10_FONT_ID, centerX - labelW / 2, labelY, label, true, EpdFontFamily::BOLD);
     if (subW > 0) {
-      renderer.drawText(SMALL_FONT_ID, centreX - subW / 2, labelY + labelH + SUBLABEL_GAP, sub);
+      renderer.drawText(SMALL_FONT_ID, centerX - subW / 2, labelY + labelH + SUBLABEL_GAP, sub);
     }
   }
 
@@ -877,7 +877,7 @@ void HomeActivity::render(RenderLock&&) {
   if (companion.menuWidth > 0) menuRect.width = companion.menuWidth;
   companionMenuRight = menuRect.x + menuRect.width;
 
-  // Narrowing the rect is all it takes to move the cover: it centres its book
+  // Narrowing the rect is all it takes to move the cover: it centers its book
   // inside whatever it is handed.
   const Rect drawnCover =
       companion.coverWidth > 0 ? Rect{coverRect.x, coverRect.y, companion.coverWidth, coverRect.height} : coverRect;
@@ -978,7 +978,7 @@ void HomeActivity::drawCompanionColumn(const Rect region, const char* label, con
   const int blockH = bubbleBlock + spriteH + BOB_HEIGHT + statusBlock;
   const int blockTop = colTop + (colH - blockH) / 2;
 
-  // Bubble spans the column; the character paces underneath it, centred on the
+  // Bubble spans the column; the character paces underneath it, centered on the
   // range it walks rather than on its own width so it does not appear to drift.
   if (!lines.empty()) {
     companion::drawSpeechBubble(renderer, colX, blockTop, colW, bubbleH, TAIL_LENGTH, companion::TailSide::Bottom);
@@ -1007,9 +1007,9 @@ void HomeActivity::drawCompanionColumn(const Rect region, const char* label, con
   const int labelW = renderer.getTextWidth(UI_10_FONT_ID, label, EpdFontFamily::BOLD);
   const int subW = sub[0] != '\0' ? renderer.getTextWidth(SMALL_FONT_ID, sub) : 0;
   const int labelY = spriteTop + spriteH + BOB_HEIGHT + LABEL_GAP;
-  const int centreX = colX + colW / 2;
-  renderer.drawText(UI_10_FONT_ID, centreX - labelW / 2, labelY, label, true, EpdFontFamily::BOLD);
+  const int centerX = colX + colW / 2;
+  renderer.drawText(UI_10_FONT_ID, centerX - labelW / 2, labelY, label, true, EpdFontFamily::BOLD);
   if (subW > 0) {
-    renderer.drawText(SMALL_FONT_ID, centreX - subW / 2, labelY + labelH + SUBLABEL_GAP, sub);
+    renderer.drawText(SMALL_FONT_ID, centerX - subW / 2, labelY + labelH + SUBLABEL_GAP, sub);
   }
 }

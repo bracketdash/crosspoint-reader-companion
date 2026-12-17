@@ -2,7 +2,7 @@
 
 namespace {
 // Keep the JSON keys short: this file is rewritten on every session end and the
-// whole document is held in RAM while serialising.
+// whole document is held in RAM while serializing.
 constexpr uint16_t CONTENT_MINUTES = companion::MoodThresholds{}.contentMinutes;
 }  // namespace
 

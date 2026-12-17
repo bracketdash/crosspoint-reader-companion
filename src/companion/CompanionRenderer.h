@@ -6,7 +6,7 @@
 
 namespace companion {
 
-// Logical footprint of a pose at the given integer scale, for layout maths.
+// Logical footprint of a pose at the given integer scale, for layout math.
 constexpr int poseWidth(const int scale) { return SPRITE_WIDTH * scale; }
 constexpr int poseHeight(const int scale) { return SPRITE_HEIGHT * scale; }
 
@@ -23,7 +23,7 @@ constexpr int poseHeight(const int scale) { return SPRITE_HEIGHT * scale; }
  * integer scaling keeps the baked dither pattern intact.
  */
 // `mirrored` flips the sprite horizontally so a walking character can face the
-// way it is travelling. The sprites are symmetric enough to read either way, so
+// way it is traveling. The sprites are symmetric enough to read either way, so
 // no second set of art is needed.
 void drawPose(const GfxRenderer& renderer, CompanionId id, Mood mood, int x, int y, int scale, bool mirrored = false);
 

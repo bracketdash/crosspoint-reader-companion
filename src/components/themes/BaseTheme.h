@@ -234,7 +234,7 @@ constexpr ThemeMetrics values = {.batteryWidth = 15,
 struct HomeCompanionLayout {
   Rect region;         // empty when the theme has no room to spare
   int menuWidth = 0;   // narrows the menu so the companion can sit beside it
-  int coverWidth = 0;  // narrows the cover tile, which re-centres the cover leftwards
+  int coverWidth = 0;  // narrows the cover tile, which re-centers the cover leftwards
 };
 
 // Below this the strip under the menu cannot hold a character and its status,
