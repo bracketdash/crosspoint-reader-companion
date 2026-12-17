@@ -9,7 +9,7 @@ namespace companion {
 
 enum class Mood : uint8_t { Thriving = 0, Content = 1, Peckish = 2, Neglected = 3 };
 
-// Tunables kept in one struct so tests can pin behavior without rebuilding the
+// Tunables kept in one struct so tests can pin behaviour without rebuilding the
 // firmware defaults.
 struct MoodThresholds {
   uint16_t thrivingMinutes = 25;  // credited minutes today that earn Thriving
@@ -63,7 +63,7 @@ int32_t localDayNumber(int32_t year, uint32_t month, uint32_t day, uint32_t hour
  * @brief Per-day reading counters and streak bookkeeping.
  *
  * Kept here rather than inside the persisted store so every day-rollover and
- * streak transition is host-tested; CompanionState only serializes these fields.
+ * streak transition is host-tested; CompanionState only serialises these fields.
  *
  * Two day markers are tracked because they answer different questions:
  * counterDay says which day minutesToday belongs to, while lastQualifyingDay is

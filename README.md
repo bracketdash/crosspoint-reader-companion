@@ -59,7 +59,7 @@ Read regularly and your companion thrives. Ignore it and it sulks, wilts, or pow
 Left to right in each strip: **Thriving · Content · Peckish · Neglected**.
 
 ### Sophocles — the fox
-House Telemanus's sigil fox from *Red Rising*. Aristocratic, judgmental, and permanently
+House Telemanus's sigil fox from *Red Rising*. Aristocratic, judgemental, and permanently
 convinced you are hiding jellybeans.
 
 ![Sophocles in four moods](docs/companion/sophocles.png)
@@ -346,7 +346,7 @@ appears in the settings picker automatically. The build step packs the art into 
 **fail the build** with a `file:line` error if a row is the wrong width or a line is too long for
 the speech bubble.
 
-Because the panel is 1-bit, there is no color: the dither densities are what give the artwork
+Because the panel is 1-bit, there is no colour: the dither densities are what give the artwork
 its shading, and they are resolved at build time so the render path stays trivial.
 
 ---

@@ -42,7 +42,7 @@ class HalClock {
   //
   // Unlike localTime() this never substitutes a cached value: callers doing date
   // arithmetic (reading streaks) must be able to tell "clock unknown" from a
-  // real date, because a stale one silently corrupts elapsed-day math. Returns
+  // real date, because a stale one silently corrupts elapsed-day maths. Returns
   // false when the board has no RTC or its oscillator never ran (never synced).
   //
   // Performs an I2C transaction on every call, so keep it off render paths.

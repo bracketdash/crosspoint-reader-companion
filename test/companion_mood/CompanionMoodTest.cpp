@@ -89,7 +89,7 @@ TEST(CompanionMood, WithoutClockThrivingStillReachable) {
   EXPECT_EQ(companion::evaluate(in), Mood::Thriving);
 }
 
-// ------------------------------------------------------------- calendar math
+// ------------------------------------------------------------ calendar maths
 
 TEST(CompanionCalendar, EpochIsDayZero) { EXPECT_EQ(companion::daysFromCivil(1970, 1, 1), 0); }
 
@@ -309,7 +309,7 @@ TEST(CompanionLedger, ClocklessModeUsesSessionMinutesOnly) {
 }
 
 // ------------------------------------------------------------ reachability
-// Every tier must be reachable by a plausible sequence of real behavior, and
+// Every tier must be reachable by a plausible sequence of real behaviour, and
 // each must be exited again. A mood nobody can reach is dead art.
 
 TEST(CompanionReachability, EveryMoodOccursOverALivedTimeline) {

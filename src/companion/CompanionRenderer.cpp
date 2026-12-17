@@ -155,7 +155,7 @@ void drawSpeechBubble(const GfxRenderer& renderer, const int x, const int y, con
   // into the bubble instead of being a stuck-on shape.
   if (side == TailSide::Bottom) {
     const int baseHalf = std::max(3, std::min(tailLength / 2, w / 8));
-    const int midX = left + w / 3;  // off-center, towards the character's head
+    const int midX = left + w / 3;  // off-centre, towards the character's head
     const int baseLeftX = midX - baseHalf;
     const int baseRightX = midX + baseHalf;
     const int tipY = bottom + tailLength;
