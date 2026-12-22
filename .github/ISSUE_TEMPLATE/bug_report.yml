@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for trying this. It is version 1 and has only ever run on an Xteink X3, so
-        reports from other devices are especially useful.
+        Thanks for trying this. It has only run on an Xteink X3 and an X4 Pro so far, so reports
+        from other devices are especially useful.
 
         If the problem still happens with the companion turned **off** in Settings, it is a
         CrossPoint bug rather than a companion one — please report it upstream instead.
@@ -24,28 +24,12 @@ body:
     validations:
       required: true
 
-  - type: dropdown
-    id: device
-    attributes:
-      label: Device
-      description: Which device does this happen on? Pick "Other" for boards CrossPoint does not release firmware for — those are maintained in their own port repositories.
-      options:
-        - Xteink X3
-        - Xteink X4
-        - Xteink X4 Classic
-        - Xteink X4 Pro
-        - Seeed Sticky
-        - M5Stack Paper Mono
-        - Other / not listed
-    validations:
-      required: true
-
   - type: input
     id: version
     attributes:
       label: Version
       description: From the release you flashed, or the commit you built.
-      placeholder: v1.0.0
+      placeholder: v2.1.1
     validations:
       required: true
 
